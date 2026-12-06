@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
+
+# Virtual env
+venv/
+env/
+.venv/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# Dataset (heavy)
+ml-100k/
+ml-1m/
+ml-25m/
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
