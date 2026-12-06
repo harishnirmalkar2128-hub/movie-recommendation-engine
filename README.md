@@ -85,7 +85,6 @@ A t-SNE projection of the learned movie embeddings. The visualization confirms t
 
 ![t-SNE Visualization](screenshots/results.png)
 
----
 
 ---
 🧪 Experiments
