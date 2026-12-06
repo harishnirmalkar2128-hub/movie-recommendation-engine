@@ -40,20 +40,21 @@ receive personalized Top-10 recommendations powered by learned user and item emb
 
 ## 🚀 How to Run
 
+### 1. Clone the repository
 ```bash
-# 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/movie-recommendation-engine.git
+git clone [https://github.com/harishnirmalkar2128-hub/movie-recommendation-engine.git](https://github.com/harishnirmalkar2128-hub/movie-recommendation-engine.git)
 cd movie-recommendation-engine
 ```
-# 2. Install dependencies
+
+### 2. Install dependencies
 ```bash
 pip install -r requirements.txt
 ```
-# 3. Download MovieLens dataset
-#    https://grouplens.org/datasets/movielens/
-#    Place it inside the data/ folder
-```
-# 4. Run the app
+
+### 3. Download the MovieLens dataset
+Download the dataset from the [GroupLens MovieLens page](https://grouplens.org/datasets/movielens/) and place the extracted files inside the **`data/`** folder.
+
+### 4. Run the app
 ```bash
 streamlit run app.py
 ```
