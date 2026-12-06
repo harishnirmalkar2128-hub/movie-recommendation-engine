@@ -84,5 +84,26 @@ popularity-based recommendations until enough interactions are collected.
 * **Popularity bias**: The popularity baseline over-recommends blockbuster
 movies; the embedding model surfaces more diverse, personalized picks.
 
+---
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome!  
+Feel free to check the [issues page](https://github.com/harishnirmalkar2128-hub/form-digitizer/issues) if you want to report a bug or suggest a new feature.
+
+---
+
+## 📝 License
+
+This project is created for academic purposes (**MCA Final Year Project**). It is open-source and free to use for learning and research.
+
+---
+
+## 👨‍💻 Author
+
+* **Name:** Harish Nirmalkar
+* **Course:** Master of Computer Applications (MCA)
+* **GitHub:** [@harishnirmalkar2128-hub](https://github.com/harishnirmalkar2128-hub)
+
 
 
