@@ -58,3 +58,29 @@ Download the dataset from the [GroupLens MovieLens page](https://grouplens.org/d
 ```bash
 streamlit run app.py
 ```
+📁 Project Structure
+
+```table
+├── app.py               # Streamlit web app (UI)
+├── model.py             # Embedding NN architecture
+├── train.py             # Training loop
+├── recommend.py         # Top-N recommendation logic
+├── data/                # MovieLens dataset (gitignored)
+├── requirements.txt
+└── README.md
+```
+🧪 Experiments
+* **Embedding sizes tested: 8, 16, 32, 64**
+* **Regularization: dropout + weight decay + early stopping**
+* **Loss functions compared: MSE (rating prediction) vs BCE (implicit feedback)**
+
+  ---
+📝 Report
+* **Cold-start problem**: For new users, the system falls back to
+popularity-based recommendations until enough interactions are collected.
+
+* **Popularity bias**: The popularity baseline over-recommends blockbuster
+movies; the embedding model surfaces more diverse, personalized picks.
+
+
+
