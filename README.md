@@ -58,6 +58,7 @@ Download the dataset from the [GroupLens MovieLens page](https://grouplens.org/d
 ```bash
 streamlit run app.py
 ```
+---
 📁 Project Structure
 
 ```table
@@ -69,6 +70,7 @@ streamlit run app.py
 ├── requirements.txt
 └── README.md
 ```
+---
 🧪 Experiments
 * **Embedding sizes tested: 8, 16, 32, 64**
 * **Regularization: dropout + weight decay + early stopping**
