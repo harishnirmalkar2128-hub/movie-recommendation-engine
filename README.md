@@ -44,13 +44,16 @@ receive personalized Top-10 recommendations powered by learned user and item emb
 # 1. Clone the repo
 git clone https://github.com/YOUR_USERNAME/movie-recommendation-engine.git
 cd movie-recommendation-engine
-
+```
 # 2. Install dependencies
+```bash
 pip install -r requirements.txt
-
+```
 # 3. Download MovieLens dataset
 #    https://grouplens.org/datasets/movielens/
 #    Place it inside the data/ folder
-
+```
 # 4. Run the app
+```bash
 streamlit run app.py
+```
