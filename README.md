@@ -1,2 +1,56 @@
-# movie-recommendation-engine
-Embedding-based neural movie recommender on MovieLens with a Streamlit Top-N recommendation web app.
+# 🎬 Movie Recommendation Engine using Embedding Neural Networks
+
+An embedding-based neural recommender system built on the **MovieLens** dataset, 
+with an interactive **Streamlit** web app. Users pick 5 favorite movies and instantly 
+receive personalized Top-10 recommendations powered by learned user and item embeddings.
+
+---
+
+## 📊 Results
+
+| Model | RMSE ↓ | HR@10 ↑ | NDCG@10 ↑ |
+|---|---|---|---|
+| Popularity Baseline | — | — | — |
+| Average Rating Baseline | — | — | — |
+| **Embedding NN (ours)** | **0.xx** | **0.xx** | **0.xx** |
+
+> Our embedding model beats the popularity baseline by **xx%** on HR@10.
+
+---
+
+## ✨ Features
+
+- 🧠 User & movie embeddings learned via a neural network with an MLP head
+- ⭐ Rating prediction (MSE) **and** implicit feedback (BCE with negative sampling)
+- 🎭 Side information: movie genres + user age bucket
+- 🔥 Top-10 unseen movie recommendations for any user
+- 📈 Embedding visualization with t-SNE (similar genres cluster together)
+- 🌐 Interactive Streamlit web app
+
+---
+
+## 🛠️ Tech Stack
+
+- **Model:** PyTorch (Embedding layers + MLP)
+- **Data:** MovieLens 100K / 1M
+- **Frontend:** Streamlit
+- **Viz:** Matplotlib / Plotly / scikit-learn (t-SNE)
+
+---
+
+## 🚀 How to Run
+
+```bash
+# 1. Clone the repo
+git clone https://github.com/YOUR_USERNAME/movie-recommendation-engine.git
+cd movie-recommendation-engine
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Download MovieLens dataset
+#    https://grouplens.org/datasets/movielens/
+#    Place it inside the data/ folder
+
+# 4. Run the app
+streamlit run app.py
