@@ -71,6 +71,23 @@ streamlit run app.py
 └── README.md
 ```
 ---
+---
+
+## 📸 Screenshots & Results
+
+### 🖥️ Web App Interface
+Here is a glimpse of the interactive Streamlit application where users can select their favorite movies and get personalized recommendations.
+
+![App Interface](screenshots/main.png)
+
+### 📈 Embedding Visualization (t-SNE)
+A t-SNE projection of the learned movie embeddings. The visualization confirms that similar movies cluster together in the latent space.
+
+![t-SNE Visualization](screenshots/results.png)
+
+---
+
+---
 🧪 Experiments
 * **Embedding sizes tested: 8, 16, 32, 64**
 * **Regularization: dropout + weight decay + early stopping**
