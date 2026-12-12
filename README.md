@@ -120,6 +120,6 @@ This project is created for academic purposes (**MCA Final Year Project**). It i
 * **Name:** Harish Nirmalkar
 * **Course:** Master of Computer Applications (MCA)
 * **GitHub:** [@harishnirmalkar2128-hub](https://github.com/harishnirmalkar2128-hub)
-
+* **LinkedIn:** [Harish Nirmalkar](https://www.linkedin.com/in/harish-nirmalkar2128/)
 
 
